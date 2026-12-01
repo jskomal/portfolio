@@ -1,5 +1,4 @@
 import { useState } from "react";
-import headshot from "./assets/images/headshot.webp";
 import sampleSpace from "./assets/images/sample-space-preview.webp";
 import "./App.css";
 
@@ -105,29 +104,6 @@ function App() {
               <a href="https://github.com/jskomal">GitHub</a>
               <a href="https://www.linkedin.com/in/jskomal/">LinkedIn</a>
               <span>Software engineering · Technical sales</span>
-            </div>
-          </div>
-          <div className="portrait-composition">
-            <div className="portrait-frame">
-              <img
-                src={headshot}
-                alt="Jordan Skomal"
-                width="440"
-                height="520"
-              />
-              <span className="portrait-caption">
-                Developer. Customer advocate. Jazz musician.
-              </span>
-            </div>
-            <div className="portrait-note">
-              <span className="note-symbol" aria-hidden="true">
-                ♪
-              </span>
-              <p>
-                Good solutions start
-                <br />
-                with good listening.
-              </p>
             </div>
           </div>
         </section>

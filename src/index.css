@@ -51,11 +51,11 @@ button {
 }
 a:focus-visible,
 button:focus-visible {
-  outline: 2px solid #c3ed87;
+  outline: 2px solid #bda4ff;
   outline-offset: 6px;
 }
 ::selection {
-  background: #c3ed87;
+  background: #bda4ff;
   color: #101513;
 }
 @media (prefers-reduced-motion: reduce) {

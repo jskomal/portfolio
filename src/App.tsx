@@ -456,6 +456,10 @@ function App() {
               <span>University of Colorado Denver</span>
               <strong>Software Engineering / 2021–2022</strong>
               <span>Turing School of Software & Design</span>
+              <strong>Trumpet Performance, M.M. / 2014–2016</strong>
+              <span>New England Conservatory</span>
+              <strong>Trumpet Performance, B.A. / 2009–2014</strong>
+              <span>University of Northern Colorado</span>
             </div>
           </div>
           <div className="about-copy">

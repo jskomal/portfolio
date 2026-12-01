@@ -452,7 +452,7 @@ function App() {
               The same curiosity.
             </h2>
             <div className="education-note">
-              <strong>Computer Science, B.A. / 2003–2006</strong>
+              <strong>Computer Science, B.A. / 2023–2026</strong>
               <span>University of Colorado Denver</span>
               <strong>Software Engineering / 2021–2022</strong>
               <span>Turing School of Software & Design</span>

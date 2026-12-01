@@ -265,30 +265,6 @@ function App() {
               </div>
             </div>
           </article>
-          <article className="plugin-project">
-            <div>
-              <p className="eyebrow">Java / Desktop plugin</p>
-              <h3>Gielinor Postcards</h3>
-              <p>
-                Turn an in-game moment into a keepsake. A Java plugin that
-                captures screenshots, hides UI clutter, applies photo filters,
-                and exports styled postcards.
-              </p>
-            </div>
-            <div>
-              <ul className="tags" aria-label="Gielinor Postcards technologies">
-                {["Java", "RuneLite API", "Swing / AWT", "Gradle"].map((t) => (
-                  <li key={t}>{t}</li>
-                ))}
-              </ul>
-              <a
-                className="text-link"
-                href="mailto:jskomal@gmail.com?subject=Gielinor%20Postcards%20project"
-              >
-                Ask me about the build
-              </a>
-            </div>
-          </article>
         </section>
         <section
           className="approach-section"
@@ -472,6 +448,18 @@ function App() {
             <p>
               Listened to customers, matched products to their needs, handled
               returns, and took responsibility for store opening and closing.
+            </p>
+          </div>
+          <div className="experience-row">
+            <div>
+              <h3>Jazz Musician</h3>
+              <p>Performer &amp; Educator / Denver, CO</p>
+            </div>
+            <span className="experience-date">2010–Present</span>
+            <p>
+              Perform professionally as a trumpet player with Denver-area jazz
+              and brass ensembles. Teach students, collaborate across ensembles,
+              and bring preparation, listening, and adaptability to every performance.
             </p>
           </div>
         </section>
